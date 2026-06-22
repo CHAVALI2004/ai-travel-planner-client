@@ -1,0 +1,35 @@
+.tripDetails {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.tripBox {
+  width: 800px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.tripBox h2 {
+  color: #4f46e5;
+  margin-bottom: 20px;
+}
+
+.tripBox p {
+  margin: 10px 0;
+}
+
+.tripBox h3 {
+  margin-top: 25px;
+}
+
+.tripBox pre {
+  margin-top: 15px;
+  white-space: pre-wrap;
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+}

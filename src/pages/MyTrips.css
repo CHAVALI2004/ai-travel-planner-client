@@ -1,0 +1,55 @@
+.myTrips {
+  padding: 30px;
+}
+
+.myTrips h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.tripGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.tripCard {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+
+.tripCard h3 {
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.tripCard p {
+  margin: 8px 0;
+}
+
+.tripCard pre {
+  white-space: pre-wrap;
+  margin-top: 15px;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 8px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.deleteBtn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: crimson;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.deleteBtn:hover {
+  background: darkred;
+}
